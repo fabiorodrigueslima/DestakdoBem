@@ -28,6 +28,9 @@ export const instituto = {
 // Calcula sozinho quantos anos o projeto tem (2014 → hoje)
 export const anosDeProjeto = new Date().getFullYear() - instituto.fundacao
 
+// CONFIRMAR com o Maxwell: a história dele fala em 10 mil e também em 20 mil
+export const pessoasAlcancadas = '10 mil'
+
 // Pix — hoje está no nome do Maxwell (pessoa física).
 // Quando o instituto tiver Pix no CNPJ, troque aqui.
 export const pix = {
@@ -36,12 +39,10 @@ export const pix = {
   titular: 'Maxwell C. Pereira', // CONFIRMAR / trocar pelo CNPJ quando tiver
 }
 
-// Números de impacto
-// Só números que saíram em reportagens. Quando o Maxwell passar
-// os números atuais, troque aqui.
+// Números de impacto (enviados pelo Maxwell)
 export const numeros = [
   { valor: String(anosDeProjeto), rotulo: 'anos fazendo o bem' },
-  { valor: '+4 mil', rotulo: 'pessoas já ajudadas' },
+  { valor: `+${pessoasAlcancadas}`, rotulo: 'pessoas alcançadas' },
   { valor: 'Todo o DF', rotulo: 'atendido a partir de São Sebastião' },
   { valor: '100%', rotulo: 'trabalho voluntário' },
 ]
@@ -96,15 +97,13 @@ export const beneficiosParceiro = [
   'Fortalece a imagem da sua empresa na comunidade',
 ]
 
-// Galeria — coloque as fotos em public/galeria/ e liste aqui.
-// Enquanto não tiver fotos, aparecem quadros de exemplo.
+// Galeria — as fotos ficam em public/galeria/.
+// Para colocar uma foto nova, adicione uma linha aqui.
+// Atenção: o nome do arquivo tem que ser igual, com maiúsculas e minúsculas.
 export const galeria: { foto?: string; legenda: string }[] = [
-  { legenda: 'Entrega de cadeira de rodas' },
-  { legenda: 'Distribuição de cestas básicas' },
-  { legenda: 'Ação de Natal com as crianças' },
-  { legenda: 'Reforma dos equipamentos' },
-  { legenda: 'Equipe de voluntários' },
-  { legenda: 'Doação de roupas' },
+  { foto: '/galeria/Cadeiras.jpg', legenda: 'Cadeira de rodas pronta para empréstimo' },
+  { foto: '/galeria/Marmitas.jpg', legenda: 'Marmitas preparadas pelos voluntários' },
+  { foto: '/galeria/Cesta.jpg', legenda: 'Cestas básicas para as famílias' },
 ]
 
 // Empresas parceiras — adicione quando tiver

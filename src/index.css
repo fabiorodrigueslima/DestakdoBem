@@ -433,7 +433,7 @@ p + p {
 
 .galeria__item img,
 .galeria__vazio {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 5;
   width: 100%;
   object-fit: cover;
   border-radius: var(--raio);
@@ -748,4 +748,32 @@ p + p {
   max-width: none;
   object-fit: cover;
   border-radius: var(--raio);
+}
+
+.sobre__fecho {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+  font-weight: 800;
+  font-style: italic;
+  color: var(--cor-principal);
+}
+
+.selos + p,
+.citacao + p {
+  margin-top: 1.2rem;
+}
+
+.sobre {
+  align-items: start;
+}
+
+.sobre__imagem {
+  position: sticky;
+  top: 100px;
+}
+
+@media (max-width: 900px) {
+  .sobre__imagem {
+    position: static;
+  }
 }
