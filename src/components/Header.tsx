@@ -1,11 +1,13 @@
 import { useState } from 'react'
 import { Logo } from './Logo'
+import { galeria } from '../data/site'
 
 const links = [
   { href: '#sobre', texto: 'Quem somos' },
   { href: '#servicos', texto: 'O que fazemos' },
   { href: '#preciso-de-ajuda', texto: 'Preciso de ajuda' },
-  { href: '#galeria', texto: 'Nossas ações' },
+  // "Nossas ações" só aparece quando tiver foto na galeria
+  ...(galeria.some((item) => item.foto) ? [{ href: '#galeria', texto: 'Nossas ações' }] : []),
   { href: '#parceiros', texto: 'Empresas' },
 ]
 

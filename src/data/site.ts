@@ -13,8 +13,9 @@ export const contato = {
   instagram: 'destakdobem',
   facebook: 'destakdobem',
   email: '', // CONFIRMAR: o instituto tem e-mail?
-  endereco: 'Quadra 4, 38 — Vila São José, São Sebastião — DF, 71693-005', // CONFIRMAR
-  horario: 'Atendimento com agendamento pelo WhatsApp', // CONFIRMAR
+  // O endereço completo só vai no WhatsApp, até o Maxwell autorizar mostrar no site
+  endereco: 'São Sebastião — DF', // CONFIRMAR
+  horario: 'Atendimento com agendamento pelo WhatsApp',
 }
 
 export const instituto = {
@@ -35,12 +36,14 @@ export const pix = {
   titular: 'Maxwell C. Pereira', // CONFIRMAR / trocar pelo CNPJ quando tiver
 }
 
-// Números de impacto — CONFIRMAR todos com o Maxwell
+// Números de impacto
+// Só números que saíram em reportagens. Quando o Maxwell passar
+// os números atuais, troque aqui.
 export const numeros = [
   { valor: String(anosDeProjeto), rotulo: 'anos fazendo o bem' },
-  { valor: '+4 mil', rotulo: 'pessoas ajudadas' },
-  { valor: '700', rotulo: 'cadeiras de rodas para empréstimo' },
-  { valor: '20', rotulo: 'voluntários' },
+  { valor: '+4 mil', rotulo: 'pessoas já ajudadas' },
+  { valor: 'Todo o DF', rotulo: 'atendido a partir de São Sebastião' },
+  { valor: '100%', rotulo: 'trabalho voluntário' },
 ]
 
 export const servicos = [

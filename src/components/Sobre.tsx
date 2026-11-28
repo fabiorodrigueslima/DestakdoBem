@@ -13,9 +13,9 @@ export function Sobre() {
   return (
     <section id="sobre" className="secao">
       <div className="container sobre">
-        <div className="sobre__imagem" aria-hidden="true">
-          {/* Troque por uma foto real do Maxwell ou da equipe */}
-          <span>Foto do Maxwell / equipe</span>
+        {/* Quando tiver uma foto do Maxwell ou da equipe, troque o src abaixo */}
+        <div className="sobre__imagem">
+          <img src="/logo-redonda.svg" alt="Logo do Instituto Destak do Bem" />
         </div>
 
         <div>

@@ -277,7 +277,7 @@ p + p {
 .sobre__imagem {
   aspect-ratio: 4 / 5;
   border-radius: var(--raio);
-  background: repeating-linear-gradient(45deg, #fecaca, #fecaca 12px, #fee2e2 12px, #fee2e2 24px);
+  background: radial-gradient(circle at 50% 40%, #1b2a4a, #070b16);
   display: grid;
   place-items: center;
   font-weight: 700;
@@ -734,4 +734,18 @@ p + p {
   background:
     radial-gradient(circle at 85% 15%, rgba(245, 179, 1, 0.12), transparent 35%),
     linear-gradient(160deg, var(--cor-clara) 0%, var(--branco) 70%);
+}
+
+.sobre__imagem img {
+  width: 75%;
+  max-width: 360px;
+}
+
+.sobre__imagem img[src$='.jpg'],
+.sobre__imagem img[src$='.png'] {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  border-radius: var(--raio);
 }
