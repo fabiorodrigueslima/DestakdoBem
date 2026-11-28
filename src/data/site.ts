@@ -108,7 +108,6 @@ export const galeria: { foto?: string; legenda: string }[] = [
   { foto: '/galeria/cestas-basicas.jpg', legenda: 'Cestas básicas para as famílias' },
   { foto: '/galeria/Marmitas.jpg', legenda: 'Marmitas preparadas pelos voluntários' },
   { foto: '/galeria/acao-de-natal.jpg', legenda: 'Ação de Natal do Destak do Bem' },
-  { foto: '/galeria/equipe.jpg', legenda: 'Nossa equipe de voluntários' },
   { foto: '/galeria/Cadeiras.jpg', legenda: 'Cadeira de rodas pronta para empréstimo' },
 ]
 
