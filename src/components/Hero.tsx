@@ -10,7 +10,7 @@ export function Hero() {
         </h1>
         <p className="hero__texto">
           O Destak do Bem empresta equipamentos de mobilidade e doa alimentos, roupas e brinquedos para
-          famílias que precisam. Tudo feito por voluntários, sem ajuda do governo.
+          famílias que precisam. Tudo feito por voluntários.
         </p>
         <div className="hero__botoes">
           <a href="#como-ajudar" className="botao botao--primario botao--grande">
