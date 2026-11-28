@@ -6,7 +6,7 @@ export function ComoAjudar() {
 
   async function copiarPix() {
     try {
-      await navigator.clipboard.writeText(pix.chave)
+      await navigator.clipboard.writeText(pix.chaveCopiar)
       setCopiado(true)
       setTimeout(() => setCopiado(false), 2500)
     } catch {

@@ -13,8 +13,8 @@ export const contato = {
   instagram: 'destakdobem',
   facebook: 'destakdobem',
   email: '', // CONFIRMAR: o instituto tem e-mail?
-  // O endereço completo só vai no WhatsApp, até o Maxwell autorizar mostrar no site
-  endereco: 'São Sebastião — DF', // CONFIRMAR
+  // Endereço que o próprio Destak divulga nos panfletos
+  endereco: 'Quadra 4, Lote 38 — São José, São Sebastião — DF',
   horario: 'Atendimento com agendamento pelo WhatsApp',
 }
 
@@ -28,15 +28,15 @@ export const instituto = {
 // Calcula sozinho quantos anos o projeto tem (2014 → hoje)
 export const anosDeProjeto = new Date().getFullYear() - instituto.fundacao
 
-// CONFIRMAR com o Maxwell: a história dele fala em 10 mil e também em 20 mil
-export const pessoasAlcancadas = '10 mil'
+// Número confirmado pelo Maxwell (nov/2026)
+export const pessoasAlcancadas = '20 mil'
 
-// Pix — hoje está no nome do Maxwell (pessoa física).
-// Quando o instituto tiver Pix no CNPJ, troque aqui.
+// Pix no CNPJ do instituto (confirmado no panfleto oficial do Destak)
 export const pix = {
-  chave: '61986128058',
-  tipo: 'Celular',
-  titular: 'Maxwell C. Pereira', // CONFIRMAR / trocar pelo CNPJ quando tiver
+  chave: '57.145.049/0001-50', // como aparece na tela
+  chaveCopiar: '57145049000150', // só números, para colar no app do banco
+  tipo: 'CNPJ',
+  titular: 'Instituto Destak do Bem',
 }
 
 // Números de impacto (enviados pelo Maxwell)
@@ -101,9 +101,20 @@ export const beneficiosParceiro = [
 // Para colocar uma foto nova, adicione uma linha aqui.
 // Atenção: o nome do arquivo tem que ser igual, com maiúsculas e minúsculas.
 export const galeria: { foto?: string; legenda: string }[] = [
-  { foto: '/galeria/Cadeiras.jpg', legenda: 'Cadeira de rodas pronta para empréstimo' },
+  { foto: '/galeria/reforma-voluntarios.jpg', legenda: 'Voluntários reformando cadeiras de rodas' },
+  { foto: '/galeria/cadeiras-prontas.jpg', legenda: 'Cadeiras prontas para empréstimo' },
+  { foto: '/galeria/maxwell-consertando.jpg', legenda: 'Conserto de equipamentos na sede' },
+  { foto: '/galeria/voluntarios-marmitas.jpg', legenda: 'Voluntários com as marmitas prontas' },
+  { foto: '/galeria/cestas-basicas.jpg', legenda: 'Cestas básicas para as famílias' },
   { foto: '/galeria/Marmitas.jpg', legenda: 'Marmitas preparadas pelos voluntários' },
-  { foto: '/galeria/Cesta.jpg', legenda: 'Cestas básicas para as famílias' },
+  { foto: '/galeria/acao-de-natal.jpg', legenda: 'Ação de Natal do Destak do Bem' },
+  { foto: '/galeria/equipe.jpg', legenda: 'Nossa equipe de voluntários' },
+  { foto: '/galeria/Cadeiras.jpg', legenda: 'Cadeira de rodas pronta para empréstimo' },
+]
+
+// Reconhecimentos que o Destak já recebeu
+export const reconhecimentos = [
+  'Certificado de Ouro do Rotary Club de Taguatinga (2021), pelos serviços prestados à comunidade',
 ]
 
 // Empresas parceiras — adicione quando tiver
