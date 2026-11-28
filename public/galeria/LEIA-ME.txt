@@ -1,0 +1,8 @@
+Coloque aqui as fotos das ações do Destak do Bem.
+
+Exemplo: entrega-cadeira.jpg
+
+Depois, abra src/data/site.ts e na lista "galeria" escreva:
+  { foto: '/galeria/entrega-cadeira.jpg', legenda: 'Entrega de cadeira de rodas' },
+
+Dica: diminua as fotos antes (largura de uns 1200px) para o site ficar rápido.
