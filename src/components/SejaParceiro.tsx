@@ -6,6 +6,8 @@ export function SejaParceiro() {
 
   function enviar(e: FormEvent) {
     e.preventDefault()
+    // Segurança: não envia campos vazios ou só com espaços
+    if (!form.nome.trim() || !form.empresa.trim() || !form.telefone.trim()) return
     const mensagem =
       `Olá, Destak do Bem! Quero ser parceiro.\n` +
       `Nome: ${form.nome}\nEmpresa: ${form.empresa}\nTelefone: ${form.telefone}\n` +
@@ -44,6 +46,8 @@ export function SejaParceiro() {
             Seu nome
             <input
               required
+              maxLength={80}
+              autoComplete="name"
               value={form.nome}
               onChange={(e) => setForm({ ...form, nome: e.target.value })}
             />
@@ -52,6 +56,8 @@ export function SejaParceiro() {
             Empresa
             <input
               required
+              maxLength={100}
+              autoComplete="organization"
               value={form.empresa}
               onChange={(e) => setForm({ ...form, empresa: e.target.value })}
             />
@@ -61,6 +67,10 @@ export function SejaParceiro() {
             <input
               required
               type="tel"
+              maxLength={20}
+              pattern="[0-9()+\s-]{8,20}"
+              title="Digite só números, por exemplo (61) 99999-9999"
+              autoComplete="tel"
               value={form.telefone}
               onChange={(e) => setForm({ ...form, telefone: e.target.value })}
             />
@@ -69,6 +79,7 @@ export function SejaParceiro() {
             Como sua empresa quer ajudar?
             <textarea
               rows={3}
+              maxLength={500}
               value={form.ajuda}
               onChange={(e) => setForm({ ...form, ajuda: e.target.value })}
             />
@@ -76,6 +87,10 @@ export function SejaParceiro() {
           <button type="submit" className="botao botao--primario botao--grande">
             Enviar pelo WhatsApp
           </button>
+          <p className="formulario__aviso">
+            🔒 Seus dados não ficam guardados no site. Eles vão direto para a conversa no WhatsApp do Destak
+            do Bem.
+          </p>
         </form>
       </div>
     </section>

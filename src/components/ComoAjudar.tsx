@@ -31,6 +31,10 @@ export function ComoAjudar() {
             <p className="pix__info">
               Chave {pix.tipo} • {pix.titular}
             </p>
+            <p className="pix__alerta">
+              🛡️ Antes de confirmar, veja se no app do banco aparece o nome <strong>{pix.titular}</strong>.
+              Se aparecer outro nome, não pague e avise a gente.
+            </p>
             <button className="botao botao--primario" onClick={copiarPix}>
               {copiado ? 'Chave copiada! ✓' : 'Copiar chave Pix'}
             </button>

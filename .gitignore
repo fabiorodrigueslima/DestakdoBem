@@ -25,3 +25,12 @@ dist-ssr
 
 # Arquivos grandes que não devem ir para o GitHub
 *.zip
+
+# Segurança: nunca enviar senhas/chaves para o GitHub
+.env
+.env.*
+!.env.example
+# Vídeos e fotos originais ficam fora do GitHub
+public/whatsapp/
+*.mp4
+*.mov

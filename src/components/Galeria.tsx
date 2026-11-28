@@ -13,11 +13,11 @@ export function Galeria() {
           {galeria
             .filter((item) => item.foto)
             .map((item) => (
-            <figure key={item.legenda} className="galeria__item">
-              <img src={item.foto} alt={item.legenda} loading="lazy" />
-              <figcaption>{item.legenda}</figcaption>
-            </figure>
-          ))}
+              <figure key={item.legenda} className="galeria__item">
+                <img src={item.foto} alt={item.legenda} loading="lazy" />
+                <figcaption>{item.legenda}</figcaption>
+              </figure>
+            ))}
         </div>
         <p className="centro">
           <a
